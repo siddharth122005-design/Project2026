@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collective Face Detection System | PBL Project</title>
+    <meta name="description" content="A modern academic prototype for a Collective Face Detection System using HTML, CSS, and JavaScript.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">CFDS PROTOTYPE</div>
+            <div class="stage-badge">Stage: Concept/Planning</div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Collective Face Detection System</h1>
+            <p class="problem-statement">
+                Traditional face detection systems often struggle with high-density crowds and collective environments. 
+                This project focuses on optimizing detection accuracy and speed for simultaneous multiple face identification in academic and research settings.
+            </p>
+            <div class="objective">Objective: To develop a scalable simulation for robust multi-face localization.</div>
+        </section>
+
+        <!-- Detection Tool Section -->
+        <section class="detection-tool" id="simulation">
+            <div class="card">
+                <div class="upload-area" id="drop-zone">
+                    <div id="upload-prompt">
+                        <span style="font-size: 3rem; margin-bottom: 1rem; display: block;">📸</span>
+                        <p>Click or drag & drop an image to start simulation</p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Supported: JPG, PNG, WEBP</p>
+                    </div>
+                    <input type="file" id="file-input" hidden accept="image/*">
+                    
+                    <div class="preview-container" id="preview-container">
+                        <img src="" id="preview-img" alt="Uploaded Preview">
+                        <div id="bounding-boxes-layer"></div>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="detect-btn" class="btn" disabled>Detect Faces</button>
+                    <div id="result-badge" class="result-badge">Faces Detected: 0</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workflow Section -->
+        <section>
+            <h2 class="section-title">Project Workflow</h2>
+            <div class="workflow-grid">
+                <div class="workflow-item">
+                    <div class="feature-icon">📥</div>
+                    <h3>Image Input</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Raw image acquisition</p>
+                </div>
+                <div class="workflow-item">
+                    <div class="feature-icon">⚙️</div>
+                    <h3>Processing</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Grayscale & Normalization</p>
+                </div>
+                <div class="workflow-item">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Face Detection</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Pattern Matching Logic</p>
+                </div>
+                <div class="workflow-item">
+                    <div class="feature-icon">📊</div>
+                    <h3>Output Display</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Result Visualization</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section>
+            <h2 class="section-title">Key Features</h2>
+            <div class="grid-3">
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Multi-Face Detection</h3>
+                    <p>Conceptualized logic to handle overlapping and varying face sizes in a single frame.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Real-Time Concept</h3>
+                    <p>Architecture designed for low-latency processing in live video stream environments.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Fast Processing</h3>
+                    <p>Optimized simulation algorithms to demonstrate quick identification capabilities.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section>
+            <h2 class="section-title">Technology Stack</h2>
+            <div class="grid-3" style="text-align: center;">
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>HTML5</h3>
+                    <p>Semantic Structure</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>CSS3</h3>
+                    <p>Modern Academic UI</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📜</div>
+                    <h3>JavaScript</h3>
+                    <p>Simulation Logic</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Scope Section -->
+        <section class="future-scope">
+            <h2 class="section-title" style="margin-bottom: 2rem;">Future Scope</h2>
+            <div class="scope-list">
+                <div class="scope-item">
+                    <div class="scope-dot"></div>
+                    <p>Integration with Real-time Webcam detection</p>
+                </div>
+                <div class="scope-item">
+                    <div class="scope-dot"></div>
+                    <p>Implementation of AI-based Face Recognition</p>
+                </div>
+                <div class="scope-item">
+                    <div class="scope-dot"></div>
+                    <p>Smart Attendance System integration</p>
+                </div>
+                <div class="scope-item">
+                    <div class="scope-dot"></div>
+                    <p>Enhanced Security Systems & Alerts</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 3rem; border-top: 1px solid var(--glass-border); color: var(--text-muted);">
+        <p>&copy; 2024 Collective Face Detection System | Academic Research Prototype</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
